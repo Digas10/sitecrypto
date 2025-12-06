@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Crypto App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!--busca e alarme-->
+    <div class="container">
+        <div class="row mt-2">
+            <div class="col-12 text-end">
+                <i class="fa-solid fa-magnifying-glass fa-2x mx-2"></i>
+                <i class="fa-regular fa-bell fa-2x mx-1"></i>
+            </div>
+        </div>
+    </div>
+    <!--saldo-->
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div id="balance">
+                      <img src="assets/Card/Card/Card/Illustration/Card/Illustration/2.png" id="btc1">
+                    <p> Seu Saldo</p>
+                    <h2>$ 15.500,50</h2>
+                     <img src="assets/Card/Card/Card/Illustration/1.png" id="btc2" >
+                    <p class="mt-5"><i class="fa-solid fa-arrow-trend-up"></i> $ 1830,00 de lucro</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--top moedas-->
+    <div class="container mt-3">
+        <div class="row">
+            <div class="col-8">
+                <h4>Top Ativos</h4>
+            </div>
+            <div class="col-4 text-end">
+                <p class="legenda">Veja Tudo</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-6">
+                <div class="moeda">
+                    <i class="fa-brands fa-bitcoin fa-2x"></i> <span class="tituloMoeda">Bitcoin</span>
+                    <h4 class="valor">$ 45.898,16</h4>
+                    <p class="lucratividade">24,55% <i class="fa-solid fa-caret-up"></i></p>
+                    <img src="assets/Card/Chart line.png">
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="moeda">
+                    <i class="fa-brands fa-ethereum fa-2x"></i><span class="tituloMoeda">Ethereum</span>
+                    <h4 class="valor">$5.898,16</h4>
+                    <p class="lucratividade">2,55% <i class="fa-solid fa-caret-up"></i></p>
+                    <img src="assets/Card/Chart line.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--noticias-->
+    <div class="container mt-3 mb-5">
+        <div class="row">
+            <div class="col-8">
+                <h4>Noticias</h4>
+            </div>
+            <div class="col-4 text-end">
+                <p class="legenda">Veja Tudo</p>
+            </div>
+        </div>
+        <div class="row noticia">
+            <div class="col-3">
+                <img src="assets/Card/Mask group.png" width="100%">
+            </div>
+            <div class="col-9">
+                <p class="textoNoticia">Ações da Tesla sobem 35% após anúncio de Elon Musk</p>
+            </div>
+        </div>
+          <div class="row noticia">
+            <div class="col-3">
+                <img src="assets/Card/Mask group.png" width="100%">
+            </div>
+            <div class="col-9">
+                <p class="textoNoticia">Ações da Tesla sobem 35% após anúncio de Elon Musk</p>
+            </div>
+        </div>
+          <div class="row noticia">
+            <div class="col-3">
+                <img src="assets/Card/Mask group.png" width="100%">
+            </div>
+            <div class="col-9">
+                <p class="textoNoticia">Ações da Tesla sobem 35% após anúncio de Elon Musk</p>
+            </div>
+        </div>
+          <div class="row noticia">
+            <div class="col-3">
+                <img src="assets/Card/Mask group.png" width="100%">
+            </div>
+            <div class="col-9">
+                <p class="textoNoticia">Ações da Tesla sobem 35% após anúncio de Elon Musk</p>
+            </div>
+        </div>
+        <!--rodape com menus-->
+        <div class="container-fluid" id="footer">
+            <div class="row pt-3">
+                <div class="col-2 text-center">
+                    <div class="itemMenu">
+                        <i class="fa-solid fa-house itemMenu"></i>
+                        <p class="menu">Home</p>
+                    </div>
+                </div>
+                <div class="col-2 text-center">
+                    <div class="itemMenu">
+                        <i class="fa-solid fa-chart-simple itemMenu"></i>
+                        <p class="menu">Market</p>
+                    </div>
+                </div>
+                <div class="col-4 text-center">
+                    <div id="plus">+</div>
+                </div>
+                <div class="col-2 text-center">
+                    <div class="itemMenu">
+                        <i class="fa-solid fa-chart-pie itemMenu"></i>
+                        <p class="menu">Portifólio</p>
+                    </div>
+                </div>
+                <div class="col-2 text-center">
+                    <div class="itemMenu">
+                        <i class="fa-solid fa-gear itemMenu"></i>
+                        <p class="menu">Settings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
